@@ -1,0 +1,21 @@
+{
+  "name": "Natan Rizzo — Visibilidade e Soluções Digitais",
+  "short_name": "Natan Rizzo",
+  "description": "Sites, SEO local, soluções digitais e consultoria para empresas em Petrópolis - RJ e região.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080C15",
+  "theme_color": "#080C15",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/logo-nr-compacta.png",
+      "sizes": "584x201",
+      "type": "image/png"
+    }
+  ]
+}
