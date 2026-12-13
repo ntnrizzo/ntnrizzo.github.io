@@ -9,7 +9,7 @@ const PORTFOLIO_CONFIG = {
   calendarUrl: '',    // Ex.: 'https://cal.com/natanrizzo/reuniao'
   lensContent: {
     visibilidade: {
-      heroHeading: 'Inovando a sua presença digital',
+      heroHeading: 'Sites e soluções para empresas de Petrópolis serem encontradas — e escolhidas.',
       editorialHeading: 'Presença que passa confiança e faz sua empresa se destacar na região',
       editorialCopy:
         'Quando um cliente de Petrópolis pesquisa sua clínica, loja ou serviço na internet, a primeira impressão decide se ele entra em contato. Estruturo sua base visual, sua presença local no Google e, quando o momento pede, coordeno parceiros de social media e publicidade paga dentro da mesma direção.',
@@ -72,7 +72,7 @@ const PORTFOLIO_CONFIG = {
   cases: [
     {
       id: 'self-storage',
-      title: 'Self Storage Pedro II',
+      title: 'Self Storage Pedro Segundo',
       lens: 'visibilidade',
       lensLabel: 'Para visibilidade',
       meta: 'Centro, Petrópolis - RJ',
@@ -84,7 +84,7 @@ const PORTFOLIO_CONFIG = {
         'Site completo em Petrópolis com vista em 3D dos 29 boxes, planta 2D filtrável por metragem, calculadora de espaço por uso e captação organizada para lista de espera.',
       imageSrc: 'assets/case-self-storage.png',
       imagePosition: 'center 58%',
-      imageAlt: 'Interface em 3D do projeto Self Storage Pedro II em Petrópolis',
+      imageAlt: 'Interface em 3D do projeto Self Storage Pedro Segundo em Petrópolis',
       liveUrl: ''
     },
     {
@@ -115,11 +115,11 @@ const PORTFOLIO_CONFIG = {
       challenge:
         'Na área da saúde, credibilidade vem antes do contato. Informações soltas e visual improvisado geram insegurança em novos pacientes.',
       solution:
-        'Presença digital apresentativa com hierarquia clara entre serviços, tom acolhedor e caminho direto para agendamento de avaliação ou consulta.',
+        'Site no ar em luxsalus.com.br, com hierarquia clara entre serviços e caminho direto para agendamento. Perfil do Google corrigido com o site cadastrado: 53 visualizações em novembro, +35% sobre outubro.',
       imageSrc: 'assets/case-luxsalus.jpg',
       imagePosition: 'center 62%',
       imageAlt: 'Estética arquitetônica do case Lux Salus',
-      liveUrl: ''
+      liveUrl: 'https://www.luxsalus.com.br'
     },
     {
       id: 'luxbot',
