@@ -5,7 +5,7 @@
  * Para trocar prints reais ou inserir links dos projetos, edite imageSrc / liveUrl abaixo.
  */
 const PORTFOLIO_CONFIG = {
-  whatsappNumber: '', // Ex.: '5524999999999'
+  whatsappNumber: '5524998676926',
   calendarUrl: '',    // Ex.: 'https://cal.com/natanrizzo/reuniao'
   lensContent: {
     visibilidade: {
