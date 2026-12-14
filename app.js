@@ -75,6 +75,7 @@ const PORTFOLIO_CONFIG = {
   cases: [
     {
       id: 'self-storage',
+      logoSrc: 'assets/logo-case-self-storage.png',
       title: 'Self Storage Pedro Segundo',
       lens: 'visibilidade',
       lensLabel: 'Para visibilidade',
@@ -92,6 +93,7 @@ const PORTFOLIO_CONFIG = {
     },
     {
       id: 'moveis-pedro-ii',
+      logoSrc: 'assets/logo-case-moveis-pedro-ii.png',
       title: 'Móveis Pedro II',
       lens: 'visibilidade',
       lensLabel: 'Para visibilidade',
@@ -109,6 +111,7 @@ const PORTFOLIO_CONFIG = {
     },
     {
       id: 'lux-salus',
+      logoSrc: 'assets/logo-case-lux-salus.png',
       title: 'Lux Salus',
       lens: 'visibilidade',
       lensLabel: 'Para visibilidade',
@@ -126,6 +129,7 @@ const PORTFOLIO_CONFIG = {
     },
     {
       id: 'luxbot',
+      logoSrc: 'assets/logo-case-luxbot.png',
       title: 'LuxBot',
       lens: 'solucoes',
       lensLabel: 'Para soluções',
@@ -226,6 +230,18 @@ const PORTFOLIO_CONFIG = {
     els.thumb.style.transform = `translateX(${activeBtn.offsetLeft}px)`;
   }
 
+
+  function appendCaseLogo(frame, item) {
+    if (!item.logoSrc) return;
+    const chip = createEl('span', 'work-card__logo-chip');
+    const logo = document.createElement('img');
+    logo.src = item.logoSrc;
+    logo.alt = `Logo ${item.title}`;
+    logo.loading = 'lazy';
+    chip.append(logo);
+    frame.append(chip);
+  }
+
   function renderWorks(lensKey) {
     const filtered = PORTFOLIO_CONFIG.cases.filter((item) => item.lens === lensKey);
     els.worksGrid.className =
@@ -246,6 +262,7 @@ const PORTFOLIO_CONFIG = {
         img.alt = item.imageAlt;
         img.loading = 'lazy';
         frame.append(img);
+        appendCaseLogo(frame, item);
 
         const caption = createEl('span', 'work-card__caption');
         caption.append(
@@ -272,6 +289,7 @@ const PORTFOLIO_CONFIG = {
       if (item.imagePosition) img.style.objectPosition = item.imagePosition;
       img.loading = 'lazy';
       frame.append(img);
+      appendCaseLogo(frame, item);
 
       const caption = createEl('span', 'work-card__caption');
       caption.append(
@@ -826,15 +844,14 @@ const PORTFOLIO_CONFIG = {
     const nome = els.inputNome.value.trim();
     const empresa = els.inputEmpresa.value.trim();
     const foco = els.inputFoco.value;
-    const plano = els.inputPlano.value;
+    const plano = els.inputPlano ? els.inputPlano.value : '';
     const contexto = els.inputContexto.value.trim();
 
     const lines = [
       'Solicitação de Reunião — Natan Rizzo',
       `Nome: ${nome}`,
       `Empresa / Cidade: ${empresa}`,
-      `Foco inicial: ${foco}`,
-      `Investimento em vista: ${plano}`
+      `Foco inicial: ${foco}`
     ];
 
     if (contexto) {

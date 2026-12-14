@@ -2736,3 +2736,19 @@ a.lens-pill__btn {
     transform: translate3d(var(--px, 0px), var(--py, 0px), 0);
     will-change: transform;
   }
+
+/* Logo da empresa sobre a imagem do card de case */
+.work-card__frame { position: relative; }
+.work-card__logo-chip {
+  position: absolute; left: 0.85rem; bottom: 0.85rem; z-index: 2;
+  display: flex; align-items: center;
+  background: rgba(248, 246, 240, 0.94);
+  border-radius: 0.65rem; padding: 0.42rem 0.65rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  pointer-events: none;
+}
+.work-card__logo-chip img {
+  height: 30px; width: auto; max-width: 132px;
+  object-fit: contain; display: block;
+}
+.work-card:hover .work-card__logo-chip img { transform: none; }
