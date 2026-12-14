@@ -2077,3 +2077,208 @@ body.js-anim .reveal.is-visible {
     background: rgba(10, 10, 11, 0.96);
   }
 }
+
+/* ---------- Pílula com terceira opção (Cases) + página de cases ---------- */
+.lens-pill {
+  grid-template-columns: 1fr 1fr auto;
+}
+a.lens-pill__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+.cases-page .lens-pill__btn.is-active {
+  background: var(--white);
+  border: 1.5px solid var(--blue);
+}
+.cases-ver-btn {
+  flex: none;
+}
+
+.cases-intro {
+  padding: clamp(8rem, 16vh, 11rem) 0 clamp(2.5rem, 6vw, 4rem);
+  background:
+    radial-gradient(circle 420px at 85% 20%, rgba(37, 99, 235, 0.28), transparent 70%),
+    var(--bg);
+}
+.cases-intro__title {
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  max-width: 18ch;
+  margin: 0.6rem 0 1rem;
+}
+.cases-intro__sub {
+  color: var(--muted);
+  font-size: 1.02rem;
+  max-width: 52ch;
+}
+.cases-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 2rem;
+}
+.cases-index a {
+  padding: 0.5rem 1rem;
+  border-radius: var(--r-pill);
+  border: 1.5px solid rgba(37, 99, 235, 0.55);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: background-color 160ms var(--ease), color 160ms var(--ease);
+}
+.cases-index a:hover {
+  background: var(--blue);
+  color: var(--white);
+}
+
+/* Hero de case: foto/print real + degradê escuro esquerda→direita, cara dos posts */
+.case-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: min(92svh, 860px);
+  display: flex;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  background: var(--bg);
+}
+.case-hero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
+}
+.case-hero__shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(17,17,17,0.97) 0%, rgba(17,17,17,0.92) 38%, rgba(17,17,17,0.55) 68%, rgba(17,17,17,0.38) 100%),
+    linear-gradient(180deg, rgba(17,17,17,0.55) 0%, transparent 22%, transparent 72%, rgba(17,17,17,0.8) 100%);
+}
+.case-hero__inner {
+  position: relative;
+  z-index: 1;
+  padding-block: clamp(4rem, 10vw, 7rem);
+  width: 100%;
+}
+.case-hero__kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #7aa5f8;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.case-hero__kicker::before {
+  content: "";
+  width: 1.6rem;
+  height: 4px;
+  background: var(--blue);
+  border-radius: 2px;
+}
+.case-hero__title {
+  font-size: clamp(2.1rem, 5.2vw, 4rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  max-width: 15ch;
+  margin: 1.1rem 0 0;
+}
+.case-hero__metric {
+  font-size: clamp(3.4rem, 8vw, 6.5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--blue);
+  margin: 1.4rem 0 0;
+}
+.case-hero__copy {
+  margin-top: 1.4rem;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: rgba(245, 245, 245, 0.88);
+  max-width: 46ch;
+}
+.case-hero__bullets {
+  list-style: none;
+  padding: 0;
+  margin: 1.6rem 0 0;
+  display: grid;
+  gap: 0.7rem;
+  font-weight: 600;
+  font-size: 1.02rem;
+}
+.case-hero__bullets li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.case-hero__bullets li::before {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  background: var(--blue);
+  flex: none;
+}
+.case-hero__link {
+  display: inline-block;
+  margin-top: 1.6rem;
+  font-weight: 600;
+  color: var(--white);
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
+  text-underline-offset: 6px;
+}
+
+.cases-cta {
+  padding: clamp(4.5rem, 10vw, 7.5rem) 0;
+  background:
+    radial-gradient(circle 520px at 50% 0%, rgba(37, 99, 235, 0.35), transparent 70%),
+    var(--bg);
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+.cases-cta__title {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin: 1rem 0 0;
+  max-width: 18ch;
+}
+.cases-cta__copy {
+  margin-top: 1.2rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+  max-width: 50ch;
+}
+.cases-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+  align-items: center;
+}
+
+@media (max-width: 760px) {
+  .lens-pill__btn {
+    padding-inline: 0.5rem;
+    font-size: 0.78rem;
+  }
+  .case-hero {
+    min-height: 78svh;
+  }
+  .case-hero__shade {
+    background:
+      linear-gradient(90deg, rgba(17,17,17,0.96) 0%, rgba(17,17,17,0.82) 55%, rgba(17,17,17,0.5) 100%),
+      linear-gradient(180deg, rgba(17,17,17,0.55) 0%, transparent 22%, transparent 65%, rgba(17,17,17,0.88) 100%);
+  }
+}
