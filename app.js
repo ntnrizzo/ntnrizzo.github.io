@@ -16,24 +16,27 @@ const PORTFOLIO_CONFIG = {
       editorialImage: 'assets/case-self-storage-arch.jpg',
       editorialImageAlt: 'Fachada arquitetônica de projeto atendido em Petrópolis',
       casesSub: 'Projetos de presença digital entregues para empresas de Petrópolis e região.',
-      pillarsHeadingLines: ['Por que boas empresas perdem clientes', 'antes mesmo do primeiro contato'],
-      pillarsSub:
-        'Na maioria das vezes o problema não é o que você entrega — é o que o cliente vê antes de decidir falar com você.',
+      pillarsHeadingLines: [
+        'Por que boas empresas',
+        'perdem clientes antes do',
+        { italic: 'primeiro contato' }
+      ],
+      pillarsSub: 'O cliente decide se confia em você antes de falar com você.',
       pillars: [
         {
           kicker: 'Primeira impressão',
-          title: 'Quem não confia no que vê, fecha a aba',
-          body: 'Antes de chamar no contato, o cliente da sua cidade compara você com quem se apresenta melhor. Uma vitrine improvisada faz um trabalho excelente parecer comum.'
+          title: 'Quem não confia no que vê, fecha a aba.',
+          body: 'O cliente compara sua empresa antes de chamar. O improviso esconde sua qualidade.'
         },
         {
           kicker: 'Valor percebido',
-          title: 'Ser bem visto evita disputar preço',
-          body: 'Quando sua empresa comunica clareza e seriedade desde o primeiro olhar, a conversa deixa de começar pelo desconto e passa a começar pelo valor do seu atendimento.'
+          title: 'Ser bem visto evita disputar preço.',
+          body: 'Comunicação clara elimina a briga por descontos e destaca o seu valor.'
         },
         {
           kicker: 'Direção única',
-          title: 'Você não precisa virar especialista em digital',
-          body: 'Em vez de testar peças soltas sem saber o que traz retorno, você conta com direção estratégica dedicada para transformar presença em novos negócios.'
+          title: 'Você não precisa ser especialista.',
+          body: 'Estratégia dedicada para transformar presença digital em novos negócios.'
         }
       ],
       defaultFocoValue: 'Para visibilidade'
@@ -211,7 +214,7 @@ const PORTFOLIO_CONFIG = {
     const nodes = [];
     lines.forEach((line, idx) => {
       if (idx > 0) nodes.push(document.createElement('br'));
-      nodes.push(document.createTextNode(line));
+      if (line && typeof line === 'object' && line.italic) { const em=document.createElement('em'); em.className='pillars-heading__italic'; em.textContent=line.italic; nodes.push(em); } else { nodes.push(document.createTextNode(line)); }
     });
     targetEl.replaceChildren(...nodes);
   }
