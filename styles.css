@@ -2752,3 +2752,15 @@ a.lens-pill__btn {
   object-fit: contain; display: block;
 }
 .work-card:hover .work-card__logo-chip img { transform: none; }
+
+/* Seção final: Junte-se à equipe (da versão local) */
+.closing-cta-section{padding:0 0 clamp(3.5rem,6vw,5.5rem)}
+.closing-cta-card{position:relative;overflow:hidden;border-radius:28px;min-height:clamp(280px,38vw,400px);display:flex;align-items:center;padding:clamp(2rem,5vw,4.25rem);background:#141416;border:1px solid rgba(37,99,235,.35)}
+.closing-cta-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.closing-cta-card:hover .closing-cta-bg{transform:scale(1.02)}
+.closing-cta-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(12,12,14,.88) 0%,rgba(12,12,14,.58) 52%,rgba(37,99,235,.18) 100%)}
+.closing-cta-content{position:relative;z-index:2;max-width:540px}
+.closing-cta-title{margin:0 0 1.75rem;color:#fff;font-size:clamp(1.9rem,4vw,3.1rem);font-weight:700;line-height:1.08;letter-spacing:-.03em}
+.pill-cta--light{background:#fff;color:#111113;border-color:#fff}
+.pill-cta--light:hover{background:#f2f2f5;border-color:#f2f2f5;color:#111113}
+@media(max-width:640px){.closing-cta-card{border-radius:22px;min-height:260px;padding:2rem 1.5rem}.closing-cta-overlay{background:linear-gradient(180deg,rgba(12,12,14,.72),rgba(12,12,14,.84))}}
